@@ -8,6 +8,8 @@ services:
     envVars:
       - key: RUN_MODE
         value: webhook
+      - key: PYTHON_VERSION
+        value: 3.12.8
       - key: WEBHOOK_PATH
         value: telegram-webhook
       - key: DATABASE_PATH
